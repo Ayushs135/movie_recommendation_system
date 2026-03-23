@@ -98,21 +98,6 @@ pip install -r requirements.txt
 python app.py
 ```
 
-(or Jupyter Notebook if used)
-
----
-
-## 📁 Project Structure
-
-```
-movie_recommendation_system/
- ├── data/
- ├── notebooks/
- ├── app.py
- ├── model/
- ├── README.md
-```
-
 ---
 
 ## 📊 Insights
